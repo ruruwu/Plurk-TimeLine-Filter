@@ -1,0 +1,15 @@
+# 只納入擴充功能實際使用的檔案與公開文件。
+*
+!/.gitignore
+!/manifest.json
+!/timeline-filter.js
+!/timeline-filter.css
+!/session-viewer.js
+!/poc-native-relayout.js
+!/icons/
+!/icons/timeline-filter-16.png
+!/icons/timeline-filter-32.png
+!/icons/timeline-filter-48.png
+!/icons/timeline-filter-128.png
+!/README.md
+!/PRIVACY.md
