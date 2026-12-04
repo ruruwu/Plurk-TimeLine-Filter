@@ -23,4 +23,4 @@
 
 ## 聯絡方式
 
-如有隱私或資料處理問題，請聯絡 `[公開支援電子郵件]`。
+如有隱私或資料處理問題，請透過 [GitHub 問題回報](https://github.com/ruruwu/Plurk-TimeLine-Filter/issues) 聯絡維護者。問題回報會公開顯示，請勿附上登入憑證、私人噗文或好友名單。
