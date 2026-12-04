@@ -45,7 +45,7 @@
   summaryTitle.textContent = '河道篩選';
   const testVersion = document.createElement('span');
   testVersion.className = 'ptf-test-version';
-  testVersion.textContent = `測試版 v${chrome.runtime.getManifest().version}`;
+  testVersion.textContent = `v${chrome.runtime.getManifest().version}`;
   summaryTitle.append(' ', testVersion);
   const currentLabel = document.createElement('span');
   currentLabel.className = 'ptf-current-label';
